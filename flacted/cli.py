@@ -75,7 +75,7 @@ def flacted_main(files: tuple[Path, ...],
                  *,
                  debug: bool = False,
                  delete_all_before: bool = False) -> None:
-    """Front-end to metaflac to set common tags."""  # ruff:ignore[docstring-missing-exception]
+    """Front-end to metaflac to set common tags."""  # ruff:ignore[undocumented-raised-exception]
     setup_logging(debug=debug, loggers={'flacted': {}})
 
     def metaflac(*args: Any, **kwargs: Any) -> sp.CompletedProcess[str]:
