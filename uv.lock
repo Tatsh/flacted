@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11.5, <4.0"
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -672,7 +672,7 @@ wheels = [
 
 [[package]]
 name = "deltona"
-version = "0.6.1"
+version = "0.7.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -686,9 +686,9 @@ dependencies = [
     { name = "tomlkit" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b9/ee/c6e3548315037601cc8f325c253f2a56a47e41fc006c6e66532a67ab71cb/deltona-0.6.1.tar.gz", hash = "sha256:585d8bdf31914d3a29ffa36bc784ecd50e86a3b53a41023121009873dd910bd7", size = 343759, upload-time = "2026-12-03T22:24:43.941Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4d/42/f84de030b8d1006c1dade31fc26c1857ffab3b7d60bc034ec624671b1b60/deltona-0.7.0.tar.gz", hash = "sha256:d781cd1e01c4299ebd382bd1bd04f814341dc2a20411f7de1df402e259551997", size = 345749, upload-time = "2026-12-17T17:09:44.571Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1a/7a/5c491804bd881435b56788333fa109fcb6b1e05f13c25e5f191f1ef71a18/deltona-0.6.1-py3-none-any.whl", hash = "sha256:e7df0910b65437306dcb13e0b9de36f7c89c81e42c3a5cfde999308aeec9a62e", size = 226423, upload-time = "2026-12-03T22:24:42.254Z" },
+    { url = "https://files.pythonhosted.org/packages/18/ec/dab3277c7502439b093764fee637203f0e6b55214eef997f3e7aaece8773/deltona-0.7.0-py3-none-any.whl", hash = "sha256:567ac688d4fe2d2aed5f7ced392f8a7e6e61750e4f9772ca0410d9aa1edb24eb", size = 227214, upload-time = "2026-12-17T17:09:42.975Z" },
 ]
 
 [[package]]
@@ -824,6 +824,7 @@ wheels = [
 name = "flacted"
 version = "0.0.3"
 source = { editable = "." }
+default-groups = "all"
 dependencies = [
     { name = "bascom" },
     { name = "click" },
